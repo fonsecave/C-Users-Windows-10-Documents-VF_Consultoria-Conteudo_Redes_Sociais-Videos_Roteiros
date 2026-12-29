@@ -1,0 +1,1 @@
+# C-Users-Windows-10-Documents-VF_Consultoria-Conteudo_Redes_Sociais-Videos_Roteiros
